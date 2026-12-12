@@ -1,0 +1,42 @@
+
+ AI Response Quality Review
+
+ 1. Evaluation Task
+
+Prompt given to the AI:
+
+What is the capital city of Kenya, and where is it located?
+
+ 2. AI-Generated Response
+
+The capital city of Kenya is Nairobi. It is located in the central part of Kenya.
+
+ 3. Quality Assessment
+
+Accuracy: Correct. The capital city is Nairobi.
+
+Relevance: Relevant. The response directly answers the question.
+
+Clarity: Clear and easy to understand.
+
+Instruction Following: Satisfactory. It addresses both parts of the question.
+
+Completeness: Mostly complete. The geographical location could be more precise.
+
+ 4. Evaluator's Comments
+
+The response correctly identifies Nairobi as the capital city of Kenya. It is clear, relevant and directly answers the question. However, the location could be explained more precisely by mentioning that Nairobi is in south-central Kenya.
+
+ 5. Final Verdict
+
+Rating: Good
+
+The response is factually correct and easy to understand. A small improvement in geographical detail would make it more informative.
+
+ 6. Skills Demonstrated
+
+- Reviewing AI-generated responses
+- Checking factual accuracy
+- Assessing relevance and clarity
+- Identifying areas for improvement
+- Providing constructive feedback
